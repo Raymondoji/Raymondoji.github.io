@@ -1,0 +1,947 @@
+{
+  "records": [
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 76,
+      "satisfaction": 2
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 12,
+      "satisfaction": 2
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 44,
+      "satisfaction": 1
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 8,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 37,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 33,
+      "satisfaction": 3
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 22,
+      "satisfaction": 5
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 55,
+      "satisfaction": 5
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 54,
+      "satisfaction": 1
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 75,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 29,
+      "satisfaction": 4
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 17,
+      "satisfaction": 2
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 34,
+      "satisfaction": 3
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 22,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 7,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 31,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 38,
+      "satisfaction": 2
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 27,
+      "satisfaction": 5
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 25,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 33,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 31,
+      "satisfaction": 3
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 35,
+      "satisfaction": 5
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 76,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 20,
+      "satisfaction": 4
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 28,
+      "satisfaction": 3
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 42,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 38,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 5,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 10,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 23,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 73,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 23,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 31,
+      "satisfaction": 2
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 19,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 25,
+      "satisfaction": 3
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 35,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 26,
+      "satisfaction": 4
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 26,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 6,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 28,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 79,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 39,
+      "satisfaction": 4
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-07",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 22,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 5,
+      "satisfaction": 2
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 74,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 83,
+      "satisfaction": 4
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 29,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 38,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 40,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 43,
+      "satisfaction": 4
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 14,
+      "satisfaction": 5
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 13,
+      "satisfaction": 3
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 24,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 19,
+      "satisfaction": 3
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 27,
+      "satisfaction": 5
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 29,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Cancelled",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 35,
+      "satisfaction": 5
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 43,
+      "satisfaction": 4
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 32,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 13,
+      "satisfaction": 2
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 11,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 25,
+      "satisfaction": 2
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 33,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 20,
+      "satisfaction": 5
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 6,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 65,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 43,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 46,
+      "satisfaction": 3
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 38,
+      "satisfaction": 4
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 7,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 68,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 45,
+      "satisfaction": 4
+    },
+    {
+      "department": "Dental",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 49,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 30,
+      "satisfaction": 2
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 82,
+      "satisfaction": 3
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 7,
+      "satisfaction": 1
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 68,
+      "satisfaction": 5
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 12,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 32,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 51,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 25,
+      "satisfaction": 4
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 21,
+      "satisfaction": 2
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 28,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 40,
+      "satisfaction": 5
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 25,
+      "satisfaction": 4
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 33,
+      "satisfaction": 1
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 61,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "No-show",
+      "wait": null,
+      "satisfaction": null
+    },
+    {
+      "department": "Dental",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 7,
+      "satisfaction": 4
+    },
+    {
+      "department": "Dental",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 12,
+      "satisfaction": 1
+    },
+    {
+      "department": "Eye Clinic",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 22,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 45,
+      "satisfaction": 3
+    },
+    {
+      "department": "General Medicine",
+      "month": "2026-07",
+      "status": "Attended",
+      "wait": 22,
+      "satisfaction": 3
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-08",
+      "status": "Attended",
+      "wait": 31,
+      "satisfaction": null
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 9,
+      "satisfaction": 4
+    },
+    {
+      "department": "Paediatrics",
+      "month": "2026-09",
+      "status": "Attended",
+      "wait": 34,
+      "satisfaction": 3
+    }
+  ],
+  "source": "CareBridge Hospital \u2014 Outpatient Performance(1).xlsx",
+  "period": "July\u2013September 2026",
+  "synthetic": true,
+  "qualityLog": [
+    {
+      "A1": "Table",
+      "B1": "Column",
+      "C1": "Issue",
+      "D1": "How I resolved it",
+      "E1": "Number of records",
+      "F1": "Check result",
+      "G1": "Status"
+    },
+    {
+      "A2": "Appointments",
+      "B2": "All columns",
+      "C2": "Exact duplicate records",
+      "D2": "Removed duplicate rows by comparing all original columns",
+      "E2": "3 removed",
+      "F2": "120 unique Appointment_ID values remain",
+      "G2": "Resolved"
+    },
+    {
+      "A3": "Appointments",
+      "B3": "Department",
+      "C3": "Extra spaces around department names",
+      "D3": "Applied Trim in Power Query",
+      "E3": "Not recorded",
+      "F3": "No surrounding spaces remain",
+      "G3": "Resolved"
+    },
+    {
+      "A4": "Appointments",
+      "B4": "Arrival_Time; Consultation_Start_Time",
+      "C4": "Missing times for appointments not attended",
+      "D4": "Checked appointment status and retained expected blanks",
+      "E4": "25 appointments",
+      "F4": "16 no-shows and 9 cancellations",
+      "G4": "Reviewed\u2014expected blanks"
+    },
+    {
+      "A5": "Appointments",
+      "B5": "Satisfaction_Score",
+      "C5": "Some attended appointments have no feedback score",
+      "D5": "Kept missing scores blank and excluded them from the average",
+      "E5": "10 attended appointments",
+      "F5": "85 responses from 95 attended appointments",
+      "G5": "Retained\u2014missing feedback"
+    },
+    {
+      "A6": "Appointments",
+      "B6": "Waiting Minutes",
+      "C6": "Waiting-time accuracy check",
+      "D6": "Compared calculated minutes with consultation start minus arrival",
+      "E6": "95 attended appointments checked",
+      "F6": "All calculations match",
+      "G6": " Passed"
+    }
+  ],
+  "businessSummary": [
+    {
+      "A1": "CareBridge Hospital - Business Summary"
+    },
+    {
+      "A2": "July-September 2026 / Synthetic Portfolio dataset"
+    },
+    {
+      "A4": "THREE KEY FINDINGS"
+    },
+    {
+      "A5": "General Medicine recorded the most attended appointments (31) and the longest average waiting time (50.81 minutes). Across all departments, 47 of 95 attended appointments (49.47%) waited over 30 minutes."
+    },
+    {
+      "A6": "Dental had the highest no-show rate: 28.57%, representing 6 missed appointments out of 21 non-cancelled bookings"
+    },
+    {
+      "A7": " General Medicine had the lowest average satisfaction score (3.50/5), based on 28 responses from 31 attended appointments."
+    },
+    {
+      "A9": "Two Recommendations"
+    },
+    {
+      "A10": "Review General Medicine\u2019s scheduling, arrival patterns and consultation workflow to investigate its longer waits. Test changes and monitor waiting times and satisfaction."
+    },
+    {
+      "A11": "Investigate reasons for Dental\u2019s missed appointments. Pilot reminders and easier cancellation or rescheduling, then measure whether attendance improves."
+    },
+    {
+      "A13": "Analysis Limitations"
+    },
+    {
+      "A14": "The dataset is fictional and contains only 120 appointments over three months; findings cannot represent real hospital performance"
+    },
+    {
+      "A15": "Staffing, consultation duration, patient complexity and reasons for missed appointments are unavailable, so causes cannot be established"
+    },
+    {
+      "A16": "Satisfaction reflects 85 responses from 95 attended appointments; nonrespondents may have different experiences"
+    },
+    {
+      "A17": "The 30-minute threshold is a practice benchmark, not a clinical standard"
+    }
+  ]
+}

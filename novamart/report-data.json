@@ -1,0 +1,196 @@
+{
+  "source": "Statistics & Business Summary and Data Quality Log sheets · 12 Nov 2026 workbook",
+  "statistics": [
+    {
+      "label": "Mean",
+      "sales": 14112.5,
+      "profit": 3029.1666666666665,
+      "quantity": 2.6666666666666665
+    },
+    {
+      "label": "Standard Error",
+      "sales": 1778.9210172551743,
+      "profit": 409.5958958445754,
+      "quantity": 0.2413245696001969
+    },
+    {
+      "label": "Median",
+      "sales": 9750,
+      "profit": 2500,
+      "quantity": 2
+    },
+    {
+      "label": "Mode",
+      "sales": 8500,
+      "profit": 2500,
+      "quantity": 2
+    },
+    {
+      "label": "Standard Deviation",
+      "sales": 9743.551691706958,
+      "profit": 2243.449116156105,
+      "quantity": 1.3217891045025332
+    },
+    {
+      "label": "Sample Variance",
+      "sales": 94936799.56896552,
+      "profit": 5033063.936781609,
+      "quantity": 1.7471264367816088
+    },
+    {
+      "label": "Kurtosis",
+      "sales": -0.031537464636747004,
+      "profit": 0.7618376550700616,
+      "quantity": -0.8976429560743964
+    },
+    {
+      "label": "Skewness",
+      "sales": 1.0971038225293317,
+      "profit": 1.1677399488800093,
+      "quantity": 0.572390061917757
+    },
+    {
+      "label": "Range",
+      "sales": 34000,
+      "profit": 8750,
+      "quantity": 4
+    },
+    {
+      "label": "Minimum",
+      "sales": 2000,
+      "profit": 250,
+      "quantity": 1
+    },
+    {
+      "label": "Maximum",
+      "sales": 36000,
+      "profit": 9000,
+      "quantity": 5
+    },
+    {
+      "label": "Sum",
+      "sales": 423375,
+      "profit": 90875,
+      "quantity": 80
+    },
+    {
+      "label": "Count",
+      "sales": 30,
+      "profit": 30,
+      "quantity": 30
+    }
+  ],
+  "insights": [
+    {
+      "title": "Overall Sales Performance",
+      "text": "NovaMart generated total sales of ₦423,375.00 across 30 orders, with an average sales value of ₦14,112.50 per order."
+    },
+    {
+      "title": "Profitability",
+      "text": "NovaMart recorded ₦90,875.00 in total profit, with an average profit of ₦3,029.17 per order, representing approximately 21.46% of total sales."
+    },
+    {
+      "title": "Customer Order Value",
+      "text": "The median sales amount of ₦9,750.00 is lower than the average of ₦14,112.50, suggesting that higher-value orders increased the overall average."
+    },
+    {
+      "title": "Substantial Variation",
+      "text": "Sales amounts show substantial variation, with a standard deviation of ₦9,743.55 and values ranging from ₦2,000.00 to ₦36,000.00."
+    },
+    {
+      "title": "Discount Impact",
+      "text": "Profit margins decreased from 30% at 0% discount to 12.5% at 20% discount, indicating that higher discount levels were associated with lower profitability."
+    },
+    {
+      "title": "High Revenue, Low Margins",
+      "text": "Products P019 and P007 generated revenue of ₦36,000 and ₦32,000 respectively. Both recorded profit margins of 12.5%, below NovaMart’s overall margin of 21.46%."
+    }
+  ],
+  "recommendations": [
+    "NovaMart should investigate the products and sales channels associated with high-value orders, identify factors contributing to sales variability, and monitor profitability to support better business decisions.",
+    "Review pricing, costs, and discounts for P019 and P007 to identify opportunities to improve their profit margins."
+  ],
+  "limitations": [
+    {
+      "area": "Inventory",
+      "limitation": "Nine products are flagged as out of stock because their recorded balances are negative; actual availability requires verification. Reorder flags based on these balances are provisional and should be verified before ordering. Historical stockout records and demand data are unavailable, so stockout frequency and true overstocking cannot be confirmed.",
+      "recommendation": "Monitor stockout dates and product demand to improve inventory planning"
+    },
+    {
+      "area": "Warehouse",
+      "limitation": "Only the Main warehouse is represented. Overall warehouse efficiency cannot be established without additional operational data.",
+      "recommendation": "Collect warehouse performance data to assess efficiency."
+    },
+    {
+      "area": "Staffing",
+      "limitation": "Store 1 recorded the highest number of orders (10), but employee headcount, customer traffic, and workload capacity are unavailable. Additional staffing needs cannot be determined reliably.",
+      "recommendation": "Collect employee headcount, customer traffic, and workload data to assess whether Store 1 or other stores require additional staff."
+    },
+    {
+      "area": "Store Performance",
+      "limitation": "Limited monthly observations prevent a reliable assessment of consistent underperformance.",
+      "recommendation": "Monitor store performance over a longer period."
+    },
+    {
+      "area": "Sales Representative Coaching",
+      "limitation": "Complete monthly sales coverage has not been confirmed. The limited observations are insufficient to reliably identify representatives requiring coaching.",
+      "recommendation": "Confirm complete monthly sales records and compare each representative’s monthly sales with their target before identifying coaching needs."
+    }
+  ],
+  "qualityLog": [
+    {
+      "table": "Customers",
+      "column": "Age",
+      "issue": "Unknown Values",
+      "resolution": "Retained as Unknown, and Flagged for review",
+      "affected": 12,
+      "check": "Issue confirmed",
+      "status": "Monitoring"
+    },
+    {
+      "table": "Products",
+      "column": "Category",
+      "issue": "Unknown Values",
+      "resolution": "Retain as Unknown, Awaiting Source Confirmation",
+      "affected": 11,
+      "check": "Issue confirmed",
+      "status": "Open"
+    },
+    {
+      "table": "Products",
+      "column": "Brand",
+      "issue": "Unknown Values",
+      "resolution": "Retain as Unknown, Awaiting Source Confirmation",
+      "affected": 7,
+      "check": "Issue confirmed",
+      "status": "Open"
+    },
+    {
+      "table": "Products",
+      "column": "Selling Price",
+      "issue": "Incorrect and Unknown Values",
+      "resolution": "Checked against product records; corrected 4 records and retained 1 as historical price",
+      "affected": "5 incorrect values and 1 unknown",
+      "check": "Needs Review",
+      "status": "Open"
+    },
+    {
+      "table": "Inventory",
+      "column": "Current Stock",
+      "issue": "Negative Values",
+      "resolution": "Negative stock quantities identified; investigation ongoing",
+      "affected": 9,
+      "check": "Issue confirmed",
+      "status": "Under Investigation"
+    },
+    {
+      "table": "Orders",
+      "column": "Order ID",
+      "issue": "Duplicate Check",
+      "resolution": "No duplicate Order IDs found",
+      "affected": "30 unique IDs",
+      "check": "Passed",
+      "status": "Passed"
+    }
+  ]
+}
